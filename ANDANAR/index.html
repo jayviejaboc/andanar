@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | My College Diary</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0277BD; /* Black background */
+            color: #000; /* Yellow text */
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        header {
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 4px solid #81d4fa;
+            background-color: #3b82f6; /* Slight dark gray for contrast */
+        }
+
+        header h1 {
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        header h1 a {
+            text-decoration: none;
+            color: #000;
+        }
+
+        nav a {
+            color: #000;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #fff;
+            text-shadow: 0 0 10px #111	;
+        }
+
+        /* Hero Section */
+        .hero {
+            flex: 1;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            padding: 0 10%;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-text {
+            padding-bottom: 10vh;
+            max-width: 600px;
+        }
+
+        .hero-text h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .hero-text h2 {
+            font-size: 70px;
+            font-weight: bold;
+            line-height: 1.1;
+            border-bottom: 8px solid #000;
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #000;
+        }
+
+        .hero-text p {
+            font-size: 22px;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .hero-image {
+            height: 90vh;
+            display: flex;
+            align-items: flex-end;
+        }
+
+        .hero-image img {
+            height: 100%;
+            width: auto;
+            display: block;
+            filter: drop-shadow(0 0 20px #81d4f4);
+            position: relative;
+            z-index: 5;
+        }
+
+        /* Footer */
+        footer {
+            padding: 20px;
+            border-top: 4px solid #81d4fa;
+            text-align: center;
+            font-weight: bold;
+            background-color: #3b82f6;
+            color: #000;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 900px) {
+            .hero {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .hero-text {
+                padding-bottom: 5vh;
+            }
+
+            .hero-image {
+                height: 60vh;
+            }
+
+            .hero-text h2 {
+                font-size: 50px;
+            }
+
+            nav a {
+                margin-left: 15px;
+                font-size: 18px;
+            }
+        }
+
+        @media (max-width: 500px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav {
+                margin-top: 10px;
+            }
+
+            .hero-text h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1><a href="index.html">My College Diary</a></h1>
+        <nav>
+            <a href="index.html">Home</a> 
+            <a href="about.html">About</a>
+            <a href="diary.html">Diary</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h3>Hi! I'm</h3>
+            <h2>Andanar,<br>Andrew Kim G.</h2>
+            <p>A 2nd Year BSIT Student at 
+                Colegio De Sta. Teresa De Avila</p>
+        </div>
+
+        <div class="hero-image">
+            <img src="andr1.jpg" alt="me">
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2026 My College Diary. All rights reserved.
+    </footer>
+
+</body>
+</html>

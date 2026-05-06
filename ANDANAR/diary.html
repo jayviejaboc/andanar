@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Diary | 2nd Year IT</title>
+    <style>
+        /* Reset and basic styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0277BD; /* white background */
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 20px 60px;
+            background-color: #3b82f6; /* gray header */
+            color: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 a {
+            color: #000;
+            text-decoration: none;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #000;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #fff;
+            text-decoration: underline;
+            transition: 0.3s;
+        }
+
+        .container {
+            flex: 1;
+            padding: 40px 10%;
+        }
+
+        .diary-entry {
+            background-color: #fff; /* dark card background */
+            border-left: 5px solid #81d4fa;
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .diary-entry:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.4);
+        }
+
+        .entry-date {
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .entry-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        .entry-content {
+            font-size: 15px;
+            line-height: 1.6;
+            color: #000;
+        }
+
+        .entry-content img {
+            max-width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        footer {
+            padding: 20px;
+            background-color: #3b82f6;
+            color: #000;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">My College Diary</a></h1>
+    <nav>
+        <a href="index.html">Home</a> 
+        <a href="about.html">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- Entry 1 -->
+    <div class="diary-entry">
+        <div class="entry-date">August 3 2024</div>
+        <div class="entry-title">Enrollment!</div>
+        <div class="entry-content">
+            During enrollment, I felt nervous and mixed with excitement because
+            my journey as a college student was about to begin.
+        </div>
+    </div>
+
+    <!-- Entry 2 -->
+    <div class="diary-entry">
+        <div class="entry-date">August 5 2024</div>
+        <div class="entry-title">1st Day</div>
+        <div class="entry-content">
+             My First day as a college student, i also felt nervous with excitement
+        </div>
+    </div>
+
+    <!-- Entry 3 -->
+    <div class="diary-entry">
+        <div class="entry-date">November 2024</div>
+        <div class="entry-title">IT week 2024-2025</div>
+        <div class="entry-content">
+            Attended the college's IT Week events. Me and my classmate create a Booth Called "JailBooth",
+            this is where we catch the other IT students who are not participating in the event
+            once we caught them, they have to stay in the prison for 30 mins, or they have to pay 5 peso bail to 
+            be released immediately.
+        </div>
+    </div>
+
+    <!-- Entry 4 -->
+    <div class="diary-entry">
+        <div class="entry-date">March 2025</div>
+        <div class="entry-title">2024-2025 SPORTSFEST</div>
+        <div class="entry-content">
+            A great event to enjoy the week and also a quick escape from the pressure on the school.
+            A week to enjoy and interact with others. No stress no pressure just enjoyment.
+            All the game are intense, all the courses are competitive and want to win, this bring extra excitement during event.
+        </div>
+    </div>
+
+    <!-- Entry 5 -->
+    <div class="diary-entry">
+        <div class="entry-date">May 2025</div>
+        <div class="entry-title">END OF 2024-2025 SCHOOL YEAR</div>
+        <div class="entry-content">
+            The 2024-2025 S.Y has officially ended! 
+            It's been a rollercoaster — challenging projects, late-night coding, and lots of group activities. 
+            Feeling proud of myself for surviving the tough assignments and growing as an IT student.
+            Celebrated with friends after classes — snacks, laughter, and a few photos to remember this moment.
+        </div>
+    </div>
+
+     <!-- Entry 6 -->
+    <div class="diary-entry">
+        <div class="entry-date">July 2026</div>
+        <div class="entry-title">Start Of 2025-2026 SCHOOL YEAR</div>
+        <div class="entry-content">
+            Unlike My 1st year, I'm not nervous entering new school year, because some of my classmates are
+            my classmates, and some professor are same during my 1st year.
+        </div>
+    </div>
+
+     <!-- Entry 7 -->
+    <div class="diary-entry">
+        <div class="entry-date">November 2025</div>
+        <div class="entry-title">2025-2026 IT week</div>
+        <div class="entry-content">
+           This Year IT Week, I Try Out Basketball but Failed to get in. But it was fun.
+        </div>
+    </div>
+
+     <!-- Entry 8 -->
+    <div class="diary-entry">
+        <div class="entry-date">January 2026</div>
+        <div class="entry-title">Start of 2nd year 2nd semester</div>
+        <div class="entry-content">
+           Same Feeling as 2nd year, 1st sem
+        </div>
+    </div>
+
+    <!-- Entry 9 -->
+    <div class="diary-entry">
+        <div class="entry-date">March 2026</div>
+        <div class="entry-title">2025-2026 Sportfest </div>
+        <div class="entry-content">
+           Another great event to enjoy the week and also a quick escape from the pressure on the school.
+        </div>
+    </div>
+
+    <!-- Entry 10 -->
+    <div class="diary-entry">
+        <div class="entry-date">April 23-24 2026</div>
+        <div class="entry-title">2nd Innovation Exhibit 2026</div>
+        <div class="entry-content">
+           All 2nd year presents IoT-Powered solutions. we didn't get any awards but we got a lot experience and knowledge during these 2 days.
+        </div>
+    </div>
+
+     <!-- Entry 11 -->
+    <div class="diary-entry">
+        <div class="entry-date">May 4-10 2026</div>
+        <div class="entry-title">Exam Week (Last Day of School)</div>
+        <div class="entry-content">
+             After a year of sacrifice and hard work, this is the last week of 2nd year, and we're getting ready for next semester
+             because that year was more difficult compare these past 2 years because of the thesis.
+        </div>
+    </div>
+</div>
+
+<footer>
+    © 2026 My College Diary - 2nd Year IT, Colegio de Sta. Teresa de Avila Foundation
+</footer>
+
+</body>
+</html>

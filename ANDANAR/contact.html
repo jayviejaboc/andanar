@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | My College Diary</title>
+    <style>
+        /* Reset & basic styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0277BD; /* black background */
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #3b82f6; /* yellow header */
+            padding: 20px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 a {
+            color: #000;
+            text-decoration: none;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #000;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        section {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 50px 20px;
+        }
+
+        .contact-card {
+            background-color: #fff; /* dark card background */
+            border-left: 5px solid #81d4fa;
+            border-radius: 15px;
+            padding: 40px 30px;
+            width: 100%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(255, 215, 0, 0.5);
+        }
+
+        .contact-card h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #000; /* yellow title */
+            border-bottom: 3px solid #000;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .contact-info {
+            font-size: 18px;
+            line-height: 2;
+            color: #000;
+        }
+
+        .contact-info strong {
+            display: block;
+            font-size: 20px;
+            margin-top: 15px;
+            color: #000; /* yellow labels */
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #3b82f6; /* yellow footer */
+            color: #000;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">My College Diary</a></h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section>
+    <div class="contact-card">
+        <h2>Contact Information</h2>
+        <div class="contact-info">
+            <strong>Email:</strong>
+            <p>andanarandrew@gmail.com</p>
+            
+            <strong>Phone:</strong>
+            <p>+63 962 499 5287</p>
+
+            <strong>Facebook:</strong>
+            <p>Andrew Kim</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 My College Diary - 2nd Year IT, Colegio de Sta. Teresa de Avila Foundation
+</footer>
+
+</body>
+</html>

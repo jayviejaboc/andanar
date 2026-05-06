@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | My College Diary</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+        background-color: #0277bd;
+        color: #fff;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    header {
+        background-color: #01579B; /* Fixed the missing color */
+        padding: 20px 60px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 8px rgba(255,215,0,0.4);
+    }
+
+    header h1 a {
+        color: #000;
+        text-decoration: none;
+        font-size: 32px;
+        font-weight: bold;
+    }
+
+    nav a {
+        color: #000;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 18px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    nav a:hover {
+        color: #fff;
+        text-decoration: underline;
+    }
+
+    .container {
+        flex: 1;
+        padding: 50px 10%;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        justify-items: center;
+    }
+
+    .gallery-item {
+        background-color: #111;
+        border: 3px solid #81d4fa;
+        border-radius: 15px;
+        overflow: hidden;
+        width: 100%;
+        max-width: 350px;
+        box-shadow: 0 8px 15px rgba(255, 215, 0, 0.4);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .gallery-item:hover {
+        transform: translateY(-10px) scale(1.03);
+        box-shadow: 0 15px 30px rgba(255, 215, 0, 0.7);
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+   
+    .caption {
+        padding: 15px;
+        background-color: #fff;
+        color: #000;
+        text-align: center;
+        font-weight: bold;
+        font-size: 18px;
+        border-top: 2px solid #81d4fa;
+    }
+
+    footer {
+        padding: 20px;
+        text-align: center;
+        font-weight: bold;
+        background-color: #3b82f6;
+        color: #000;
+    }
+
+    @media(max-width:768px){
+        .container {
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1><a href="index.html">My College Diary</a></h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="gallery-item">
+        <img src="img1.jpg">
+        <div class="caption">2024-2025  Sportfest Basketball Finals</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img2.jpg">
+        <div class="caption">Sportfest Volleyball Girls(Battle for 3rd place)</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img3.jpg">
+        <div class="caption">Battle For 3rd Place Basketball </div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img4.jpg">
+        <div class="caption">Faculty Exhibition Match</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img5.jpg">
+        <div class="caption">2025 IT week Basketball Tryout</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img6.jpg">
+        <div class="caption">2024-2025 Booth (Jailbooth)</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img8.jpg">
+        <div class="caption">2025-2026 Booth (Last day Set up)</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img9.jpg">
+        <div class="caption">2025-2026 IT week Kick Off</div>
+    </div>
+
+    <div class="gallery-item">
+        <img src="img10.jpg">
+        <div class="caption">2nd Innovation Exhibit 2026 AWARDING</div>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2024 My College Diary
+</footer>
+
+</body>
+</html>
